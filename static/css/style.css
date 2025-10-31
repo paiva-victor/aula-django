@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background-color: black;
+}
+header{
+    font-family: cursive;  
+    color: tomato;
+}
+header h1{
+    display: flex;
+    justify-content: center;
+}
+footer{
+    color:tomato;
+}
+h1{
+    margin-left: 20px;
+}
+a{
+    text-decoration: none;
+    color:tomato;
+    margin-right: 20px;
+    font-size: 20px;
+}
+a:hover{
+    color: aliceblue;
+    background-color: tomato;
+    border-radius: 10px;
+
+}
+.base{
+    color: tomato;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}

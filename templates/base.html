@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Aula Django - {% endblock %}</title>
+    {% load bootstrap5%}
+    {% bootstrap_css %}
+    {% bootstrap_javascript %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>Pobreflix</h1>
+        <nav>
+            <a href="{%url 'home' %}">home</a>
+            <a href="{%url 'produtos' %}">Filmes</a>
+            <a href="{%url 'clientes' %}">Series</a>
+        </nav>
+    </header>
+    <main class="base">
+        {% block content%}
+
+        {% endblock %}
+    </main>
+ 
+</body>
+</html>
